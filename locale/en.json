@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Document library",
+    "description": "Local document library and knowledge base: import local files or download one device manual on user request when the maintenance platform plugin is loaded and signed in, parse TXT, Markdown, CSV, JSON, PDF, DOCX, XLSX, and OCR image text on the Host with page/worksheet segmentation, extract knowledge entries that keep page or worksheet locations, and prefill a knowledge reference or document summary into the current composer. Documents and their index stay in the plugin's own DSH data directory; no account or token is stored, platform downloads never run in batches, parser workers and Chinese/English OCR language data ship locally, and panels and tools expose no absolute local paths."
+  }
+}

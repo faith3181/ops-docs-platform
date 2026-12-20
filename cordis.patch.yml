@@ -1,0 +1,11 @@
+# Ops-Space document library bundle row.
+#
+# Optional service dependency: the Host plugin resolves the shared
+# `maintenancePlatform` Cordis service through `ctx.get('maintenancePlatform')`
+# instead of a required `inject` entry, so a profile without the maintenance
+# bundle keeps local documents and the knowledge base working while platform
+# download controls stay disabled.
+- insert:
+    - id: dsh-docs-bundle
+      name: '@local/dsh-docs-bundle'
+      config: {}
